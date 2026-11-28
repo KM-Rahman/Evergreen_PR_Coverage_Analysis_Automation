@@ -115,3 +115,67 @@ Evergreen_PR_Coverage_Analysis_Automation/
 │   └── Evergreen_TV_Input.png
 │
 └── README.md
+
+
+```
+
+### Repository Contents
+
+- **Evergreen Automated (Quarterly).xlsx** — The integrated Excel reporting automation workbook.
+- **documentation/** — Formula reference documentation for the workbook.
+- **power-query/** — Power Query M scripts for data transformation and processing.
+- **screenshots/** — Visual documentation of source inputs and analytical workbook sheets.
+- **README.md** — Project documentation.
+
+## Output Preview
+
+The screenshots below demonstrate the workbook's source-data structure and analytical reporting sheets.
+
+### 1. Print / Online Input
+
+The source-data worksheet for print and online news coverage.
+
+![Print Online Input](screenshots/Evergreen_Print_Online_Input.png)
+
+### 2. TV Input
+
+The source-data worksheet for television coverage and broadcast details.
+
+![TV Input](screenshots/Evergreen_TV_Input.png)
+
+### 3. Competitor Print / Online Input
+
+The designated input area for competitor print and online coverage data.
+
+![Competitor Print Online Input](screenshots/Evergreen_Competitors_Print_Online_Input.png)
+
+### 4. Competitor TV Input
+
+The designated input area for competitor television coverage data.
+
+![Competitor TV Input](screenshots/Evergreen_Competitors_TV_Input.png)
+
+### 5. Graphs Sheet
+
+The workbook's chart-supporting analytical sheet containing PivotTable-backed analysis and chart source structures.
+
+![Graphs Sheet](screenshots/Evergreen_Graphs_Sheet.png)
+
+### 6. Data Summary
+
+The workbook's structured summary sheet containing reporting tables, recap metrics and supporting analytical blocks.
+
+![Data Summary](screenshots/Evergreen_Data_Summary.png)
+
+## Confidentiality Note
+
+This repository is intended for portfolio demonstration purposes.
+
+The case study uses dummy/synthetic source records and report examples. The documented timing observations are reproduced from the project note.
+
+The project demonstrates the workflow design, transformation approach, analytical reporting structure and measured performance improvements without exposing confidential source material.
+
+---
+
+**Project by Kazi Mahfujur Rahman**  
+Data Analyst | Reporting & BI | Workflow Automation
